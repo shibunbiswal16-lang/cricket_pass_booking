@@ -6,7 +6,7 @@ import time
 DB_CONFIG = {
     "host": "localhost",
     "user": "root",
-    "password": ""YOUR_MYSQL_PASSWORD"",  # <-- Replace with your MySQL password
+    "password": "YOUR_MYSQL_PASSWORD",  # <-- Replace with your MySQL password
     "database": "cricket_booking"
 }
 
